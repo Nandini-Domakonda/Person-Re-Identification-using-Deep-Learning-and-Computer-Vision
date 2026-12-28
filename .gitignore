@@ -1,0 +1,5 @@
+.idea/
+.vscode/
+/Market-1501-v15.09.15/
+__pycache__/
+*.pyc
